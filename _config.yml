@@ -14,8 +14,8 @@ exclude: ['_temp']
 title: Vadym Pasko
 description: "My personal website"
 
-baseurl: "/vp-site/"
-url: "https://nomad-vagabond.github.io"
+baseurl: ""
+url: "https://vadym-pasko.com"
 
 #baseurl: "/"
 #url: "http://127.0.0.1:4000"
