@@ -11,7 +11,7 @@ categories:
 
 Spline functions and parametric spline curves have already become essential tools in data fitting and complex geometry representation for several reasons: being polynomial, they can be evaluated quickly; being piecewise polynomial, they are very flexible. The flexibility of splines provides best fitting results in most cases when the underlying math of the data is unknown. You can become convinced of this trying to find best approximation of your data using [CurveExpert](https://www.curveexpert.net/){:target="_blank"}. By selecting *Tools->CurveFinder…* you can search for best data fit. After that call spline interpolation by selecting *Calculate->Polynomial Spline…* and enter spline degree. In most cases spline interpolation is the best fit.
  
-![Data Fitting with CuveExpert]({{site.url}}{{site.baseurl}}images/posts/CurveExpert.png)
+![Data Fitting with CuveExpert]({{site.url}}/images/posts/CurveExpert.png)
 
 [Spline interpolation](https://en.wikipedia.org/wiki/Spline_interpolation) is a form of interpolation where the interpolant is a special type of piecewise polynomial called a spline. Being very useful in data fitting, interpolating splines are not the only possible way of restoring implicit relation with splines. On the contrary --- interpolating splines are just a particular case of a more general superset of spline functions called [smoothing splines](https://en.wikipedia.org/wiki/Smoothing_spline).
 
@@ -103,9 +103,9 @@ So let’s take a look at the process of constructing parametric spline curves w
 
 So let’s take a look at the spline functions and the parametric spline curve they represent:
 
-![Parametric Spline Curve with Scipy. Example.]({{site.url}}{{site.baseurl}}images/posts/BlueHeart.png)
+![Parametric Spline Curve with Scipy. Example.]({{site.url}}/images/posts/BlueHeart.png)
 
-*[Here]({{site.url}}{{site.baseurl}}examples/spline-approx-scipy/example1.html) you can find a full example of building parametric spline curves with SciPy*
+*[Here]({{site.url}}/examples/spline-approx-scipy/example1.html) you can find a full example of building parametric spline curves with SciPy*
 {:center}
 
 Black triangles along parameter axes represent knots. Green polygons are actually the control polygons of the parametric spline curve and the support spline functions.
@@ -172,15 +172,15 @@ Now let’s compare the proposed approach of using parametric spline curves agai
 
 Assume we have some data and we need to find smooth spline approximation with the knot vector of minimal length:
 
-![Data Curves]({{site.url}}{{site.baseurl}}images/posts/Cy.png)
+![Data Curves]({{site.url}}/images/posts/Cy.png)
 
 If you are interested in the nature of the data on the graph: these are dependencies of additional aerodynamic lift coefficient on the wing aspect ratio. Separate curves stand for wing profiles with different curvature. Let's take the second curve from the bottom (one with the value of curvature ratio $$\bar{f} = 0.04$$) and try to find best possible approximation with splines. 
 
 But first of all we need to extract data points from the scanned image. I used [Gsys](http://www.jcprg.org/gsys/) application for this purpose but there are many alternatives. By picking points from the graph with Gsys we obtain vectors **x** and **y** that contain coordinates of data points:
 
-![Data Points Extracted with Gsys]({{site.url}}{{site.baseurl}}images/posts/OriginalData.png)
+![Data Points Extracted with Gsys]({{site.url}}/images/posts/OriginalData.png)
 
-*[Here]({{site.url}}{{site.baseurl}}examples/spline-approx-scipy/example2-data.html) you can find data points picked from the graph with Gsys*
+*[Here]({{site.url}}/examples/spline-approx-scipy/example2-data.html) you can find data points picked from the graph with Gsys*
 {:center}
 
 Before we start building splines, it’s better to define the vector of weights **w** in order to force our further approximations to pass close to the end points of the original data:
@@ -230,7 +230,7 @@ As *LSQUnivariateSpline* class requires knot vector on the call, we need to cons
     
     Here `nsample` - is the number of sample points for the spline to be evaluated at. It should be much more than the amount of data points. I put `nsample = 100`.
 
-![Least Squares Spline Approximation with Scipy. Uniform Knot Vector]({{site.url}}{{site.baseurl}}images/posts/LSQSplineUniform.png)
+![Least Squares Spline Approximation with Scipy. Uniform Knot Vector]({{site.url}}/images/posts/LSQSplineUniform.png)
 
 Well, as you can see this is definitely not the approximation we are looking for. And please believe me, varying the length of the knot-vector will not make it better. The problem is in the uniformity of the knot vector.  
 
@@ -240,13 +240,13 @@ So, the next step is to try doing the same but with the non-uniform knot vector.
 knots = [1.2, 1.85, 2.0, 2.8, 3.5]
 ~~~
 
-![Least Squares Spline Approximation with Scipy. Non-uniform Knot Vector]({{site.url}}{{site.baseurl}}images/posts/LSQSplineNon-Uniform.png)
+![Least Squares Spline Approximation with Scipy. Non-uniform Knot Vector]({{site.url}}/images/posts/LSQSplineNon-Uniform.png)
 
 As you can see, this is a completely different story and I was pretty happy to find such a good fitting by adjusting values of the knot vector manually! I had to increase the length of the knot vector, which decreased smoothness of the spline a bit but allowed me to tune its behaviour on each section.
 
 Unfortunately, if we evaluate our non-uniform spline to a wider boundaries, we can see that its extrapolating behavior, frankly speaking, is far from being satisfying:
 
-![Least Squares Spline Approximation with Scipy. Non-uniform Knot Vector]({{site.url}}{{site.baseurl}}images/posts/LSQSplineNon-Uniform_extra.png)
+![Least Squares Spline Approximation with Scipy. Non-uniform Knot Vector]({{site.url}}/images/posts/LSQSplineNon-Uniform_extra.png)
 
 So, if we seek not only for the interpolation but extrapolation as well, we need to play with knot vector values for some more time or choose a different approach.
 
@@ -268,7 +268,7 @@ xP = np.linspace(x[0], x[-1], nsample)
 yP = spline(xP)
 ~~~
 
-![Smoothing Spline Approximation with SciPy]({{site.url}}{{site.baseurl}}images/posts/SmoothSpline01.png)
+![Smoothing Spline Approximation with SciPy]({{site.url}}/images/posts/SmoothSpline01.png)
 
 *knots: [0.1062, 6.026]*
 {:center}
@@ -278,7 +278,7 @@ Not even close…
 - - -
 *s = 0.005*
 
-![Smoothing Spline Approximation with SciPy. Smoothing Factor 0.005]({{site.url}}{{site.baseurl}}images/posts/SmoothSpline0005.png)
+![Smoothing Spline Approximation with SciPy. Smoothing Factor 0.005]({{site.url}}/images/posts/SmoothSpline0005.png)
 
 *knots: [0.1062, 1.704, 2.086, 2.772, 6.026]*
 {:center}
@@ -287,7 +287,7 @@ Better, closer, warmer!
 
 A further decrease in the smoothing factor will lead to better results. But at the same time, knot vector length will increase. If we put *s = 0* we get polynomial spline interpolation that we have already faced with:
 
-![Spline Interpolation with SciPy]({{site.url}}{{site.baseurl}}images/posts/SmoothSpline0.png)
+![Spline Interpolation with SciPy]({{site.url}}/images/posts/SmoothSpline0.png)
 
 *knots: [0.1062, 0.4779, 0.7301, 0.9292, 1.088, 1.227, 1.336, 1.473, 1.581, 
 1.704, 1.805, 1.877, 1.935, 2.007, 2.086, 2.216, 2.389, 2.534, 2.656, 2.772, 2.887, 
@@ -341,7 +341,7 @@ xP = splineX(tP)
 yP = splineY(tP)
 ~~~
 
-![Parametric Spline Curve Constructed with SciPy]({{site.url}}{{site.baseurl}}images/posts/ParametricSplineOriginal.png)
+![Parametric Spline Curve Constructed with SciPy]({{site.url}}/images/posts/ParametricSplineOriginal.png)
 
 As we can see, spline function $$x(t)$$ is a straight line what is obvious, as coefficients ``coeffs_p`` are just a scaled version of the original ``coeffs_x``. 
 
@@ -357,9 +357,9 @@ I put first and last coefficients to be equal to coordinates of first and last d
 
 Now we just need to rebuild spline curve with new coefficients:
 
-![Parametric Spline Curve Optimized]({{site.url}}{{site.baseurl}}images/posts/ParametricSplineOptimized.png)
+![Parametric Spline Curve Optimized]({{site.url}}/images/posts/ParametricSplineOptimized.png)
 
-![Approximation with Parametric Spline Curve]({{site.url}}{{site.baseurl}}images/posts/ParametricSplineOptimizedScaled.png)
+![Approximation with Parametric Spline Curve]({{site.url}}/images/posts/ParametricSplineOptimizedScaled.png)
 
 *knots: [0.0, 10.79631069, 13.37747897, 18.0127707, 40.0]*
 {:center}
@@ -380,7 +380,7 @@ The problem of finding the best fit to arbitrary data points has kept my mind st
 
 The SplineCloud interactive curve fitting tool allows to construct spline fit in one click. You can adjust the smoothing factor or select Least Squares or Interpolating splines. Manipulation of knot vectors and control points of splines is available in the Fine Tune mode. With this interactive curve fitting tool you can adjust the position of knots, add duplicate knots, move control points and change their weights. This approach of manual interaction have already proven to be helpful for data of complex shape.
 
-![Interactive Spline Fitting With SplineCloud ]({{site.url}}{{site.baseurl}}images/posts/SplineCloudFineTune.png)
+![Interactive Spline Fitting With SplineCloud ]({{site.url}}/images/posts/SplineCloudFineTune.png)
 
 Most importantly, constructed curves can be pulled into your code by using SplineCloud client libraries for Python and MATLAB, and evaluated as regular functions!
 
@@ -390,18 +390,18 @@ Check out my article [Online Curve Fitting with SplineCloud](https://splinecloud
 
 The solution for this problem has also found its place at SplineCloud. If your data is represented as a graph you can extract data points from it and go straight to finding the best fit. What is remarkable about this approach, is that you can display the original plot in the background, which allows you to find a more accurate fit by comparing the shapes of the original and fitting curves.
 
-![Plot Digitizing With SplineCloud ]({{site.url}}{{site.baseurl}}images/posts/SplineCloudPlotDigitized.png)
+![Plot Digitizing With SplineCloud ]({{site.url}}/images/posts/SplineCloudPlotDigitized.png)
 
 
 - - -
 
 ### Examples
 
-[Example 1. Building Parametric Spline Curves with SciPy]({{site.url}}{{site.baseurl}}examples/spline-approx-scipy/example1.html)
+[Example 1. Building Parametric Spline Curves with SciPy]({{site.url}}/examples/spline-approx-scipy/example1.html)
 
-[Example 2. Data Points]({{site.url}}{{site.baseurl}}examples/spline-approx-scipy/example2-data.html)
+[Example 2. Data Points]({{site.url}}/examples/spline-approx-scipy/example2-data.html)
 
-[Example 2. Spline Approximation with SciPy]({{site.url}}{{site.baseurl}}examples/spline-approx-scipy/example2.html)
+[Example 2. Spline Approximation with SciPy]({{site.url}}/examples/spline-approx-scipy/example2.html)
 
 - - - 
 
