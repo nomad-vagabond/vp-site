@@ -10,11 +10,33 @@
 
     <div class='research-info'>
       <p>
-      My research activity covers a vast range of topics. 
-      My first thorough research dealt with development of a method and a corresponding algorithm for computation of the microwave scattering characteristics of electrically large objects with arbitrary shape and surface materials. The developed asymptotic method is based on the approach of physical optics, complemented with the concept of edge currents (Ufimtsev’s physical theory of diffraction). Since 2014 I have been leading a design research of Space Elevator and its systems at <a target="_blank" href="http://yuzhnoye.com/en/home/">Yuzhnoye SDO</a> (Ukraine). This work helped me to become a member of the IAA Study Group “Road to Space Elevator Era”. Participation in NASA Space Apps Challenge 2016 has given me a unique opportunity to apply my skills in the area of machine learning and initiate a research devoted to the prediction of orbital parameters for undiscovered potentially hazardous asteroids. My most recent endeavor is related to the conceptual design of a future landing mission to Europa (icy moon of Jupiter) with application of momentum exchange tether. Results of this study will be presented at IAC 2017.
+      My research interests span aerospace systems, computational engineering, machine learning, and engineering design automation. My earlier research focused on space systems, orbital mechanics, and conceptual aerospace design. More recently, I have been working on surrogate modeling, knowledge-based engineering, and computational methods for automated UAV design.
+      </p>
+    </div>
+
+    <header>
+      <h3>Doctoral Research</h3>
+    </header>
+
+    <div class='research-info'>
+      <p>
+      Since 2024, I have been a PhD Candidate in Aerospace Engineering at the State University “Kyiv Aviation Institute”, Ukraine.
       </p>
       <p>
-      In addition to the space-related studies I’m interested in design and engineering automation and knowledge management, including generative design and knowledge-based engineering. These interests pushed me towards initiating two projects: IcySplines (data fitting with splines) and CoreSolution (construction, simplification and solving nonlinear systems of equations). 
+      <strong>Research topic:</strong> <em>The Application of Surrogate-Informed Knowledge-Based Engineering in the Development of Generative Algorithms for UAV Subsystem Design and Optimization.</em>
+      </p>
+      <p>
+      My research explores the integration of surrogate models and formalized engineering knowledge into generative design algorithms for UAV subsystem development and optimization. It builds on my interest in surrogate modeling and metamodeling, and in knowledge-based engineering (KBE) as a way to formalize design knowledge. I combine these with multidisciplinary design optimization (MDO), generative design, and engineering automation, and rely on machine learning for engineering applications, numerical methods, and mathematical modeling.
+      </p>
+    </div>
+
+    <header>
+      <h3>International Research Mobility</h3>
+    </header>
+
+    <div class='research-info'>
+      <p>
+      From October to December 2026, I was a Visiting Researcher at <a target="_blank" href="https://www.isae-supaero.fr/">ISAE-SUPAERO</a> in Toulouse, France, through the NADIYA academic mobility programme. The mobility provided an opportunity to advance my doctoral research in an international aerospace research environment, exchange ideas with researchers, and explore approaches to surrogate modeling and computational engineering.
       </p>
     </div>
 
@@ -23,10 +45,36 @@
     </header>
 
     <div class='abstract'>
+      <h3 class="year">2025</h3>
+      <header>
+        <h2>Application of mesh-free methods in the wing rigidity analysis to support automation of UAV design</h2>
+        <h3 class="journal">Aerospace Technic and Technology, No. 4sup1, pp. 139–149 (with S. Yutskevych)</h3>
+      </header>
+
+        <span class="abstract-button" collapsed="false">
+            <span class="abstract-label">Abstract</span>
+            <i class="icon fa-caret-down"></i>
+        </span>
+
+      <p class="abstract-text">
+        Modern aircraft design, including both manned aircraft and unmanned aerial vehicles (UAVs), faces computational challenges balancing aerodynamic efficiency, structural integrity, and weight optimization within practical timeframes. Conventional high-fidelity methods create bottlenecks that limit the design space exploration essential for UAV development. This paper presents a computational framework that integrates mesh-free structural analysis with generative knowledge-based engineering (KBE) and surrogate modelling for the optimization of rapid automated UAV wing design. The methodology combines the formalization of classical aerodynamic and structural mechanics knowledge with programmable CAD integration using the open-source Python package CadQuery. The developed framework automatically generates parametric wing geometries, extracts geometric properties, including cross-sectional moments of inertia and volumes, and performs structural analysis without mesh generation or finite element preprocessing. Aerodynamic loads are estimated using reusable meta-models from CFD studies stored as B-spline approximations in SplineCloud, enabling decoupled workflows and rapid evaluation. The mesh-free algorithm implements the numerical integration of beam bending equations, incorporating distributed aerodynamic and gravitational loads with variable cross-sectional properties. This eliminates the computational overhead of mesh generation while maintaining sufficient accuracy for preliminary design. The workflow is embedded in a KBE wing model, automating geometry generation and structural evaluation for swept wings with variable materials and geometries. The validation studies used three NACA airfoil families (2410, 2412, 2415) across aspect ratios (6-9), sweep angles (12°-18°), and spans (500-2500 mm). Individual evaluations completed in ~20 seconds versus hours/days for FEM simulations, achieving 2-3 orders of magnitude efficiency improvement. Generated 2nd-order meta-models enable sub-millisecond response evaluations suitable for iterative optimization requiring thousands of evaluations. This research advances automated design methodologies, providing computationally efficient alternatives to high-fidelity approaches while maintaining engineering accuracy for preliminary optimization. Open-source implementation ensures accessibility for the UAV design community. Future work will focus on FEM validation, aeroelastic coupling, and extensions to complex configurations.
+      </p>
+      <a target="_blank" href="https://doi.org/10.32620/aktt.2025.4sup1.18">Full paper</a>
+    </div>
+
+    <div class='abstract'>
+      <h3 class="year">2019</h3>
+      <header>
+        <h2>Critical Technologies: Tether Climber</h2>
+        <h3 class="journal">Chapter in <a target="_blank" href="https://www.heinleinbooks.com/product-page/road-to-the-space-elevator-era">“Road to the Space Elevator Era”</a>, International Academy of Astronautics</h3>
+      </header>
+    </div>
+
+    <div class='abstract'>
       <h3 class="year">2018</h3>
       <header>
         <h2> Prediction of Orbital Parameters for Undiscovered Potentially Hazardous Asteroids Using Machine Learning </h2>
-        <h3 class="journal">Proceedings of Stardust Final Conference: Advances in Asteroids and Space Debris Engineering and Science, Astrophysics and Space Science Proceedings 52</h3>
+        <h3 class="journal">Proceedings of Stardust Final Conference: Advances in Asteroids and Space Debris Engineering and Science, Astrophysics and Space Science Proceedings 52, pp. 45–65, <a target="_blank" href="https://doi.org/10.1007/978-3-319-69956-1_3">DOI</a></h3>
       </header>
 
         <span class="abstract-button" collapsed="false">
@@ -45,7 +93,7 @@
       <h3 class="year">2017</h3>
       <header>
         <h2>EDEM - Europa Direct Encounter Mission. Possible scenario of an ultra-strong momentum exchange tether application for a future landing mission to Europa</h2>
-        <h3 class="journal">Proceedings of 68th International Astronautical Congress</h3>
+        <h3 class="journal">Proceedings of 68th International Astronautical Congress, vol. 5, pp. 3044–3057</h3>
       </header>
 
         <span class="abstract-button" collapsed="false">
@@ -66,7 +114,7 @@
 <!--      <h3 class="year">2017</h3>-->
       <header>
         <h2>An assessment of the technological feasibility of applying GEO-based solar pumped lasers for feeding the Space Elevator exoatmospheric climber</h2>
-        <h3 class="journal">Proceedings of 68th International Astronautical Congress</h3>
+        <h3 class="journal">Proceedings of 68th International Astronautical Congress, vol. 16, pp. 10641–10647</h3>
       </header>
 
         <span class="abstract-button" collapsed="false">
@@ -89,7 +137,7 @@
       <h3 class="year">2015</h3>
       <header>
         <h2> Space Elevator. Alternative Design Solutions </h2>
-        <h3 class="journal">Proceedings of the 66th International Astronautical Congress</h3>
+        <h3 class="journal">Proceedings of the 66th International Astronautical Congress, vol. 12, pp. 9505–9514</h3>
       </header>
 
         <span class="abstract-button" collapsed="false">

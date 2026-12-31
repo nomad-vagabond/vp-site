@@ -376,6 +376,11 @@
 		margin-bottom: 2em;
 	}
 
+	.research-info strong {
+		font-weight: 600;
+		color: inherit;
+	}
+
 	.profile.info {
 		/*color: red;*/
 		font-size: 0.8em;
@@ -513,22 +518,6 @@
 		font-size: 0.9em;
 		color: #2b7ba4;
 		/*line-height: 1em;*/
-	}
-
-	.rised-row {
-		margin-top: -5em;
-	}
-
-	#empty-item{
-		height: 3em;
-
-	}
-
-	.cv-link {
-		text-align: right;
-		font-style: italic;
-		font-size: 0.8em;
-		margin-top: -4.5em;
 	}
 
 	/*.interests a {*/
@@ -791,7 +780,7 @@
 .skill-title {
 	overflow: hidden;
 	text-align: left;
-	margin-bottom: 0.5em;
+	margin-bottom: 0.9em;
 	/*border: solid 1px green;*/
 }
 
@@ -799,6 +788,7 @@
 	font-weight: 400;
 	font-size: 0.8em;
 	line-height: 1.4em;
+	margin-bottom: 0;
 }
 
 .skill-title p {
@@ -809,85 +799,6 @@
 	margin-bottom: 0;
 	/*border: solid 1px red;*/
 }
-
-
-
-
-	.skillset .skitem {
-	  margin-bottom: 0.5em;
-	  overflow: hidden;
-	  text-align: left;
-	  border: solid 1px green;
-	}
-
-/*	.skillset .skitem #skitem2 {
-	  margin: 0;
-	  padding: 0;
-	  overflow: hidden;
-	  text-align: left;
-	}*/
-
-	.skillset .level-title {
-	  font-size: 0.8em;
-	  line-height: 1.4em;
-	  /*margin-top: 0;*/
-	  /*margin-bottom: 1em;*/
-	}
-	.skillset .level-bar {
-	  height: 0.5em;
-	  background: #f5f5f5;
-	}
-	.skillset .level-bar-inner {
-	  height: 0.5em;
-	  background: #7bc2d3;
-	  /*background: #2b7ba4;*/
-	  background-color: #2b7ba4;
-	  background-color: #4eb4fa;
-	  background-color: #529bc1;
-	  background-color: #5aa3c8;
-	}
-
-
-	.skillset .levbar {
-	  height: 0.6em;
-	  background: #f5f5f5;
-	  margin-bottom: 1em;
-	}
-	.skillset .levbar-inner {
-	  height: 0.6em;
-	  background-color: #5aa3c8;
-	}
-
-	h3.level-title{
-		/*margin: 0;*/
-		line-height: 1.4em;
-		font-weight: 400;
-	}
-
-	h3.skillset {
-		font-size: 1.0em;
-		font-weight: 400;
-		margin-bottom: 0.5em;
-		color: #2b7ba4;
-	}
-
-	.skitem p {
-		/*margin-top: -0.5em;*/
-		font-size: 0.8em;
-		color: #2b7ba4;
-		/*line-height: 1em;*/
-		border: solid 1px red;
-	}
-
-
-
-	.skitem .skill-text {
-		width: 50%;
-		/*border: solid 1px red;*/
-	}
-
-
-
 
 
 /* List */

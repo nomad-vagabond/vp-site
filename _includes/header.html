@@ -9,6 +9,7 @@
         <!-- <h1 id="#long-shadow" class="long-shadow"> {{ site.author.name }} </h1> -->
         <p> {{ site.author.title }} </p>
         <p> {{ site.author.title2 }} </p>
+        <p> {{ site.author.title3 }} </p>
       </div>
 
     <!-- Nav -->
@@ -39,6 +40,9 @@
         {% endif %}
         {% if site.social.researchgate %}
           <li><a target="_blank" href="{{site.social.researchgate}}" class="icon2 ai-researchgate"><span class="label">ResearchGate</span></a></li>
+        {% endif %}
+        {% if site.social.orcid %}
+          <li><a target="_blank" href="{{site.social.orcid}}" class="icon2 ai-orcid"><span class="label">ORCID</span></a></li>
         {% endif %}
         {% if site.email %}
           <li><a href="mailto:{{site.email}}" class="icon fa-envelope"><span class="label">Email</span></a></li>

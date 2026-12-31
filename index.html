@@ -2,7 +2,7 @@
 layout: default
 root: 
 title: Vadym Pasko
-description: aerospace engineer, software developer, data scientist
+description: Aerospace engineer, founder of SplineCloud, and PhD researcher in engineering design automation
 ---
 
 <!-- ABOUT -->
@@ -12,11 +12,19 @@ description: aerospace engineer, software developer, data scientist
     <header>
       <!-- <h2 class="alt"> -->
       <h3 class="alt">
-      I'm an aerospace engineer with a background in mechanical engineering, software development, scientific programming and data analysis 
+      Welcome to my personal website - a place for my work, research, and projects
       </h3>
 
       <p>
-      The list of my latest works includes: conceptual design of a landing mission to Europa (one of Jupiter's icy moons) with application of a momentum exchange tether, prediction of orbital parameters for undiscovered potentially hazardous asteroids, alternative design solutions for the space elevator components and a few other.
+      I'm an aerospace engineer, software developer, and entrepreneur interested in bringing engineering, mathematics, and software together.
+      </p>
+
+      <p>
+      Over the years, I've worked on aerospace systems, developed software products, explored computational methods, and built tools for engineering applications. Today, my work is primarily focused on engineering design automation, surrogate modeling, and knowledge-based engineering.
+      </p>
+
+      <p>
+      This website brings together some of the projects, research, and ideas I've been involved in, as well as a little about my professional journey.
       </p>
     </header>
   </div>
@@ -28,7 +36,9 @@ description: aerospace engineer, software developer, data scientist
 {% include /sections/profile.html %}
 
 
-<!-- CONTACT -->
+{% comment %}
+CONTACT - disabled. To bring it back, remove the comment tags here,
+in _includes/nav.html (menu item) and in _includes/footer.html (form validation).
 
 <!-- <hr class=six> -->
 <hr class="separator">
@@ -39,6 +49,10 @@ description: aerospace engineer, software developer, data scientist
     <header>
       <h2 class="contact">Contact</h2>
     </header>
+
+    <p>
+      I'm always interested in exchanging ideas and connecting with people working in aerospace, engineering research, computational methods, and technology development.
+    </p>
 
     <form method="post" action="https://formspree.io/{{site.email}}">
       <div class="row">
@@ -63,5 +77,6 @@ description: aerospace engineer, software developer, data scientist
 
   </div>
 </section>
+{% endcomment %}
 
 

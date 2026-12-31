@@ -496,7 +496,7 @@
     }
 
     #main section.cover {
-        padding: 4em 0em;
+        padding: 4em 0em 11em 0em;
     }
 
         #main section.cover header {
@@ -505,26 +505,13 @@
 
     /* Skill items */
 
-    .skitem .skill-text {
-        width: 70%;
-        /*border: solid 1px red;*/
-    }
-
-    /*.skill-title {
-    margin: 0;
-    padding: 0;   
-    }
-    */
-
     .skill-title, .skill-title p {
         margin: 0;
-        padding: 0;   
+        padding: 0;
     }
 
-    #skillbar-item {
-        /*border: solid red 1px; */
-        padding-top:0; 
-        margin-top:0;
+    .skill-title {
+        margin-bottom: 0.9em;
     }
 
     /* Footer */

@@ -21,7 +21,7 @@ url: "https://vadym-pasko.com"
 #url: "http://127.0.0.1:4000"
 
 avatar: images/alien_blue.png
-email: keenon3d@gmail.com
+email: vadym@splinecloud.com
 copyright_name: Vadym Pasko
 
 # Build settings
@@ -39,7 +39,8 @@ defaults:
 #Social media settings
 social:
   # twitter: username
-  researchgate: https://www.researchgate.net/profile/Vadym_Pasko
+  researchgate: https://www.researchgate.net/profile/Vadym-Pasko
+  orcid: https://orcid.org/0009-0001-7739-2204
   github: https://github.com/nomad-vagabond
   facebook: https://www.facebook.com/vadym.pasko
   linkedin: https://www.linkedin.com/in/vadym-pasko/
@@ -48,7 +49,8 @@ social:
 author:
   name: Vadym Pasko
   title: Aerospace Engineer
-  title2: Software Developer
+  title2: Technology Entrepreneur
+  title3: PhD Researcher
 
 # Outputting
 liquid:
@@ -62,8 +64,6 @@ highlighter: rouge
 
 # Links
 
-CV: https://drive.google.com/open?id=0B5Ytdnqad01yaW9aeEd0MEgwdDA
-
 papers:
 #  clarkelib: https://osf.io/m7bp5/
 #  asterion: https://osf.io/e7zfg/
@@ -74,5 +74,5 @@ papers:
   asterion: https://mfr.osf.io/render?url=https://osf.io/e7zfg/?action=download%26mode=render
 
 projects:
-  leosweep: https://leosweep.upm.es/en/
+  leosweep: https://cordis.europa.eu/project/id/607457
   asterion-cya: https://2016.spaceappschallenge.org/challenges/solar-system/near-earth-objects-machine-learning/projects/asterion-cya
